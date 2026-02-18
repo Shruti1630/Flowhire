@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.contain {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.overflow-hiddens {
+  overflow: hidden;
+}
+
+.active {
+  color: #6366f1 !important;
+}
+
+label .action input:checked ~ i {
+  background-color: #6366f1;
+}
+
+label .action input:checked ~ i::before {
+  left: calc(100% - 24px);
+}
